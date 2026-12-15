@@ -1,16 +1,15 @@
-## Hi there 👋
+## ZomBeatz Media
 
-<!--
-**ZomBeatz/ZomBeatz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free, open source apps with no account and no cloud. Your data stays on your own computer.
 
-Here are some ideas to get you started:
+**Website: [zombeatzmedia.com](https://zombeatzmedia.com)** · **Guides: [docs.zombeatzmedia.com](https://docs.zombeatzmedia.com)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| App | What it does | Runs on |
+| --- | --- | --- |
+| [**Zomello**](https://zombeatzmedia.com/zomello/) | An offline kanban planner, like Trello or Microsoft Planner, with calendar, timeline, charts and reminders. | Windows, macOS, Linux, Android |
+| [**Zom's Modzilla**](https://zombeatzmedia.com/modzilla/) | A mod manager for Linux and the Steam Deck: Nexus Mods and Thunderstore, profiles, a conflict check and Play. | Linux, Steam Deck |
+| [**Zom's HaRM**](https://zombeatzmedia.com/harm/) | A home lab manager: racks, devices, spare parts, networks, VMs and encrypted logins, with SSH, RDP and VNC built in. | Windows, Linux, Docker |
+
+Each app has a demo you can try in your browser on its page.
+
+Found a bug or have an idea? Get in touch through [zombeatzmedia.com](https://zombeatzmedia.com/#contact).
