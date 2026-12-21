@@ -1,10 +1,10 @@
 ## ZomBeatz Media
 
-[![Discord](https://img.shields.io/discord/1582280083597426752?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/7gpsQyM7T7)
+[![Discord](https://img.shields.io/discord/1582280083597426752?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.zombeatzmedia.com)
 
 Free, open source apps with no account and no cloud. Your data stays on your own computer.
 
-**Website: [zombeatzmedia.com](https://zombeatzmedia.com)** · **Guides: [docs.zombeatzmedia.com](https://docs.zombeatzmedia.com)** · **Discord: [join the community](https://discord.gg/7gpsQyM7T7)**
+**Website: [zombeatzmedia.com](https://zombeatzmedia.com)** · **Guides: [docs.zombeatzmedia.com](https://docs.zombeatzmedia.com)** · **Discord: [join the community](https://discord.zombeatzmedia.com)**
 
 | App | What it does | Runs on |
 | --- | --- | --- |
@@ -16,4 +16,4 @@ Each app has a demo you can try in your browser on its page.
 
 **Support:** every app is free. If one helps you, you can [sponsor ZomBeatz on GitHub](https://github.com/sponsors/ZomBeatz), monthly or one time. It's optional, and the apps work the same either way.
 
-Found a bug or have an idea? Post it on [our Discord](https://discord.gg/7gpsQyM7T7), or get in touch through [zombeatzmedia.com](https://zombeatzmedia.com/#contact).
+Found a bug or have an idea? Post it on [our Discord](https://discord.zombeatzmedia.com), or get in touch through [zombeatzmedia.com](https://zombeatzmedia.com/#contact).
