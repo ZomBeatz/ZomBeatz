@@ -14,6 +14,6 @@ Free, open source apps with no account and no cloud. Your data stays on your own
 
 Each app has a demo you can try in your browser on its page.
 
-**Support:** every app is free. If one helps you, you can [sponsor ZomBeatz on GitHub](https://github.com/sponsors/ZomBeatz), monthly or one time. It's optional, and the apps work the same either way.
+**Support:** every app is free. If one helps you, you can [sponsor ZomBeatz on GitHub](https://github.com/sponsors/ZomBeatz) or [tip on Ko-fi](https://ko-fi.com/zombeatz), monthly or one time. It's optional, and the apps work the same either way.
 
 Found a bug or have an idea? Post it on [our Discord](https://discord.zombeatzmedia.com), or get in touch through [zombeatzmedia.com](https://zombeatzmedia.com/#contact).
